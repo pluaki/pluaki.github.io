@@ -78,7 +78,6 @@ OPTISEE is an application that has undergone several developments and improvemen
 
 **Tools:** Dollar Universe, Confluence
 
----
 
 ## 🌱 Personal Projects
 
