@@ -46,7 +46,7 @@ Application Cartography is a collaborative project aimed at documenting and visu
 
 **Technologies & Tools:** Neo4j, Cypher, Neo4j Bloom, NeoDash, GitHub, CSV
 
-
+---
 
 ### 📚 Documentation & Knowledge Sharing
 
