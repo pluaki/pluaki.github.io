@@ -26,7 +26,8 @@ throughout my professional experience.
 
 ## 🗄️ Databases
 
-Oracle Database · Neo4j
+![Oracle Database](https://img.shields.io/badge/Oracle_Database-F80000?style=flat&logo=oracle&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat&logo=neo4j&logoColor=white)
 
 ## 🔄 Application Integration
 
