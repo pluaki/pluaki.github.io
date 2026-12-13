@@ -11,7 +11,12 @@ throughout my professional experience.
 
 ## 💻 Programming & Scripting
 
-Java · C++ · SQL · Cypher · RTE (TradeXpress)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
+![Cypher](https://img.shields.io/badge/Cypher-008CC1?style=flat&logoColor=white)
+![RTE](https://img.shields.io/badge/RTE-555555?style=flat&logoColor=white)
+
 
 ## ⚙️ Frameworks & Libraries
 
