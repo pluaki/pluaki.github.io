@@ -12,7 +12,7 @@ A selection of professional contributions and personal projects.
 
 ### 🔗 Application Integration
 
-### TradeXpress
+#### TradeXpress
 
 TradeXpress is an integration platform used to exchange and process data between different information systems.
 
