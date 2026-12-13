@@ -20,7 +20,9 @@ throughout my professional experience.
 
 ## ⚙️ Frameworks & Libraries
 
-Spring Boot · Quarkus · Qt
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat&logo=quarkus&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat&logo=qt&logoColor=white)
 
 ## 🗄️ Databases
 
