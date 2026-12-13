@@ -47,4 +47,9 @@ throughout my professional experience.
 Technologies and tools I've used occasionally through
 different projects and technical activities:
 
-Elasticsearch · Kafka · Kibana · JavaScript · PHP · PostgreSQL
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-607D8B?style=flat)
+![Kafka](https://img.shields.io/badge/Kafka-607D8B?style=flat)
+![Kibana](https://img.shields.io/badge/Kibana-607D8B?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-607D8B?style=flat)
+![PHP](https://img.shields.io/badge/PHP-607D8B?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-607D8B?style=flat)
