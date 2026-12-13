@@ -3,47 +3,35 @@ layout: default
 title: Pipiena Luaki
 ---
 
-Welcome to my professional portfolio!
+# Welcome to my professional portfolio!
 
 ## 👋 About Me
 
-I'm a software developer with experience in application
-integration, technical analysis, maintenance, and support.
+I'm a software developer with experience in application integration, technical analysis, maintenance, and support.
 
-Throughout my career, I've worked on different applications
-and technologies, from desktop software development to
-enterprise application integration.
+Throughout my career, I've worked on different applications and technologies, from desktop software development to enterprise application integration.
 
-I enjoy understanding complex systems, investigating
-technical issues, and finding practical solutions.
+I enjoy understanding complex systems, investigating technical issues, and finding practical solutions.
 
-I'm always interested in learning new technologies
-and expanding my skills through hands-on experience.
+I'm always interested in learning new technologies and expanding my skills through hands-on experience.
 
 ## 💼 Professional Background
 
-- **2006–2012 | Sephira**
-  Software development and maintenance using C++ and Qt.
+My professional experience spans software development, application integration, technical analysis, maintenance, and support.
 
-- **2013 | Government of New Caledonia**
-  Java application development.
+[View Professional Experience]({{ '/experience' | relative_url }})
 
-- **2014–Present | Bull / Atos**
-  Application integration, software development,
-  technical analysis, maintenance, and support.
+## 🛠️ Technical Skills
 
-<h2 id="technical-skills">🛠️ Technical Skills</h2>
+Experience with programming languages, frameworks, databases, integration platforms, and development tools.
 
-Java · C++ · SQL · Spring Boot · Quarkus · Qt
-
-Oracle Database · Neo4j · Git · GitHub
-
-Application Integration · Technical Analysis
+[Explore Technical Skills]({{ '/skills/' | relative_url }})
 
 ## 📂 Projects
 
-Selected projects and professional experiences
-will be presented here.
+A selection of professional contributions and personal projects, covering application integration, software development, data visualization, and technical documentation.
+
+[Discover projects]({{ '/projects/' | relative_url }})
 
 ## 🔗 Links
 
