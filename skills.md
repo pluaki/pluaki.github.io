@@ -31,7 +31,8 @@ throughout my professional experience.
 
 ## 🔄 Application Integration
 
-TradeXpress · Talend
+![TradeXpress](https://img.shields.io/badge/TradeXpress-405D72?style=flat&logoColor=white)
+![Talend](https://img.shields.io/badge/Talend-FF6D3A?style=flat&logoColor=white)
 
 ## 🧰 Development & Collaboration Tools
 
