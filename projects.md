@@ -12,13 +12,17 @@ A selection of professional contributions and personal projects.
 
 ### 🔗 Application Integration
 
-#### TradeXpress
+### TradeXpress
 
 TradeXpress is an integration platform used to exchange and process data between different information systems.
 
 **Role:** Technical Point of Contact
 
 **My involvement** includes developing and maintaining integration flows, providing technical support, investigating technical issues, assessing the feasibility of proposed solutions, and providing technical guidance to support their implementation and testing.
+
+**Migration & Modernization:** My involvement also includes contributing to initiatives aimed at replacing TradeXpress, working with Talend and EOLE as alternative integration solutions, and experimenting with Spring Batch to migrate existing TradeXpress processes.
+
+**Technologies & Tools:** TradeXpress, RTE, SQL, Oracle Database, Talend, Spring Batch
 
 ---
 
