@@ -35,4 +35,7 @@ A selection of professional contributions and personal projects, covering applic
 
 ## 🔗 Links
 
-[GitHub Profile](https://github.com/pluaki)
+- [GitHub Profile](https://github.com/pluaki)
+
+- [LinkedIn Profile](https://www.linkedin.com/in/pipiena-luaki-0848b848/)
+
