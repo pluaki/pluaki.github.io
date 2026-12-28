@@ -41,11 +41,27 @@
 
 <script>
   const now = new Date();
-  const start = new Date(2026, 11, 25);
-  const end = new Date(2027, 0, 1);
 
-  if (now >= start && now < end) {
-    document.getElementById('holiday-lights').style.display = 'flex';
+  // Guirlande : du 25 au 31 décembre 2026
+  const lightsStart = new Date(2026, 11, 25);
+  const lightsEnd = new Date(2027, 0, 1);
+
+  const lights = document.getElementById('holiday-lights');
+
+  if (lights) {
+    lights.style.display =
+      now >= lightsStart && now < lightsEnd ? 'flex' : 'none';
+  }
+
+  // Médaillon : du 28 décembre 2026 au 15 janvier 2027 inclus
+  const badgeStart = new Date(2026, 11, 28);
+  const badgeEnd = new Date(2027, 0, 16);
+
+  const badge = document.getElementById('new-year-decoration');
+
+  if (badge) {
+    badge.style.display =
+      now >= badgeStart && now < badgeEnd ? 'flex' : 'none';
   }
 </script>
 
