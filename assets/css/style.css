@@ -239,3 +239,34 @@ body:has(.holiday-lights[style*="display: flex"]) .site-header {
 body:has(.holiday-lights[style*="display: flex"]) .site-header h1 {
   color: #f4d58d;
 }
+/* Harmonisation temporaire du portfolio */
+body:has(.holiday-lights[style*="display: flex"]) {
+  background-color: #f0f4fa;
+  color: #263238;
+}
+
+/* Contenu principal */
+body:has(.holiday-lights[style*="display: flex"]) main {
+  background-color: #fafcff;
+  border: 1px solid #dce5f0;
+  box-shadow: 0 6px 24px rgba(20, 33, 61, 0.08);
+}
+
+/* Titres */
+body:has(.holiday-lights[style*="display: flex"]) main h1 {
+  color: #14213d;
+}
+
+body:has(.holiday-lights[style*="display: flex"]) main h2 {
+  color: #243b63;
+  border-bottom: 2px solid #d4af37;
+}
+
+/* Liens */
+body:has(.holiday-lights[style*="display: flex"]) a {
+  color: #176b87;
+}
+
+body:has(.holiday-lights[style*="display: flex"]) a:hover {
+  color: #b8860b;
+}
