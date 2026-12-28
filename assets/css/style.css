@@ -178,3 +178,13 @@ p {
     animation: none;
   }
 }
+
+/* Thème temporaire de fin d'année */
+body:has(.holiday-lights[style*="display: flex"]) .site-header {
+  background: linear-gradient(135deg, #101b35, #243b63);
+  color: white;
+}
+
+body:has(.holiday-lights[style*="display: flex"]) .site-header h1 {
+  color: #f4d58d;
+}
