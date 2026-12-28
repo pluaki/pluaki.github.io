@@ -231,7 +231,7 @@ p {
 }
 
 /* Thème temporaire de fin d'année */
-body.site-header {
+.site-header {
   background: linear-gradient(135deg, #101b35, #243b63);
   color: white;
 }
