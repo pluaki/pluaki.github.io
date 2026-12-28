@@ -26,6 +26,19 @@ h2 {
   padding-bottom: 8px;
 }
 
+/* Fil légèrement incurvé de la guirlande */
+.holiday-lights::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 1%;
+  width: 98%;
+  height: 38px;
+  border-bottom: 2px solid #64748b;
+  border-radius: 0 0 50% 50%;
+  pointer-events: none;
+}
+
 /* Links */
 a {
   color: var(--primary);
