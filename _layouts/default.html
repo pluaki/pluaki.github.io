@@ -8,6 +8,13 @@
 </head>
 <body>
 
+    <!-- Guirlande de fin d'année -->
+  <div id="holiday-lights" class="holiday-lights" aria-hidden="true" hidden>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
   <header class="site-header">
     <h1>Pipiena Luaki</h1>
     <p>Software Development | Application Integration | Technical Analysis</p>
@@ -26,4 +33,15 @@
   </main>
 
 </body>
+
+  <script>
+    const now = new Date();
+    const start = new Date(2026, 11, 25);
+    const end = new Date(2027, 0, 1);
+
+    if (now >= start && now < end) {
+      document.getElementById('holiday-lights').hidden = false;
+    }
+  </script>
+
 </html>
