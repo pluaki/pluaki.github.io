@@ -116,13 +116,7 @@ p {
   position: relative;
   height: 42px;
   padding: 0 12px;
-  background: linear-gradient(
-    to bottom,
-    transparent 9px,
-    #263238 10px,
-    #263238 12px,
-    transparent 13px
-  );
+  background: none;
 }
 
 .holiday-lights[hidden] {
