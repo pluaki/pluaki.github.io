@@ -32,15 +32,15 @@
     {{ content }}
   </main>
 
-  <script>
-    const now = new Date();
-    const start = new Date(2026, 11, 25);
-    const end = new Date(2027, 0, 1);
+<script>
+  const now = new Date();
+  const start = new Date(2026, 11, 25);
+  const end = new Date(2027, 0, 1);
 
-    if (now >= start && now < end) {
-      document.getElementById('holiday-lights').hidden = false;
-    }
-  </script>
+  if (now >= start && now < end) {
+    document.getElementById('holiday-lights').style.display = 'flex';
+  }
+</script>
 
 </body>
 </html>
