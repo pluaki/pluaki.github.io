@@ -107,3 +107,67 @@ p {
   font-size: 1.1rem;
   margin: 0;
 }
+
+/* Guirlande lumineuse de fin d'année */
+.holiday-lights {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  position: relative;
+  height: 42px;
+  padding: 0 12px;
+  background: linear-gradient(
+    to bottom,
+    transparent 9px,
+    #263238 10px,
+    #263238 12px,
+    transparent 13px
+  );
+}
+
+.holiday-lights[hidden] {
+  display: none;
+}
+
+.holiday-lights span {
+  width: 13px;
+  height: 21px;
+  margin-top: 11px;
+  border-radius: 45% 45% 50% 50%;
+  background: #ffd166;
+  box-shadow: 0 0 12px 4px #ffd166;
+  animation: holiday-twinkle 2s infinite alternate;
+}
+
+/* Ampoules de différentes couleurs */
+.holiday-lights span:nth-child(4n + 1) {
+  background: #ff595e;
+  box-shadow: 0 0 12px 4px #ff595e;
+}
+
+.holiday-lights span:nth-child(4n + 2) {
+  background: #8ac926;
+  box-shadow: 0 0 12px 4px #8ac926;
+}
+
+.holiday-lights span:nth-child(4n + 3) {
+  background: #ffca3a;
+  box-shadow: 0 0 12px 4px #ffca3a;
+}
+
+/* Scintillement */
+@keyframes holiday-twinkle {
+  from { opacity: 0.45; }
+  to   { opacity: 1; }
+}
+
+.holiday-lights span:nth-child(even) {
+  animation-delay: 0.8s;
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+  .holiday-lights span {
+    animation: none;
+  }
+}
