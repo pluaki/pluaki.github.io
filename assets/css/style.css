@@ -25,6 +25,57 @@ h2 {
   border-bottom: 2px solid var(--secondary);
   padding-bottom: 8px;
 }
+/* Médaillon du Nouvel An 2027 */
+.site-header {
+  position: relative;
+}
+
+.new-year-decoration {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+
+  background: radial-gradient(circle at 35% 30%, #243b63, #101b35);
+  border: 2px solid #d4af37;
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.35);
+
+  color: #f4d58d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+
+  text-align: center;
+}
+
+.new-year-decoration strong {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+}
+
+.new-year-decoration small {
+  font-size: 0.65rem;
+}
+
+.new-year-stars {
+  font-size: 0.9rem;
+  color: #ffd700;
+}
+
+/* Adaptation mobile */
+@media (max-width: 768px) {
+  .new-year-decoration {
+    position: static;
+    margin: 0 auto 20px;
+    width: 90px;
+    height: 90px;
+  }
+}
 
 /* Fil légèrement incurvé de la guirlande */
 .holiday-lights::before {
